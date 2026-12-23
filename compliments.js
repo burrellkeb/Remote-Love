@@ -79,5 +79,7 @@ var COMPLIMENTS = {
   "2026-12-21": ["loving you", "your mismatched socks"],
   "2026-12-22": ["how you talk to me", "that you make me want to be a better man"],
   "2026-12-23": ["that you will finally see my gifts soon!", "you more than anything"],
-  "2026-12-24": { special: "Your Christmas gift will take over from here" },  // Christmas Eve: no "I love", no respin
+  "2026-12-24": { special: "Merry Christmas Eve beautiful!" },  // Christmas Eve: no "I love", no respin
+  "2026-12-25": { special: "Merry Christmas gorgeous! I love you so much!" },  // Christmas day: no "I love", no respin
+  "2026-12-26": ["that I see your beautiful face tomorrow", "the excitement I feel right now"],
 };
